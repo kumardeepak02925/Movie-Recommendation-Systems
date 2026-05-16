@@ -1,0 +1,16 @@
+# Ignore the large similarity matrix used only for local development
+similarity.pkl
+
+# Python and Streamlit artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+
+# Local editor / OS files
+.DS_Store
+Thumbs.db
+.qodo/
